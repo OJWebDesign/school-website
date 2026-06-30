@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bright Future International School</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+header{
+    background:#003366;
+    color:white;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:500;
+}
+
+.hero{
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1600");
+    background-size:cover;
+    background-position:center;
+    height:85vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero p{
+    font-size:22px;
+    margin:20px 0;
+}
+
+.btn{
+    background:#ffcc00;
+    color:#000;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:6px;
+    font-weight:bold;
+}
+
+section{
+    padding:70px 8%;
+}
+
+.title{
+    text-align:center;
+    color:#003366;
+    margin-bottom:40px;
+    font-size:38px;
+}
+
+.about{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#003366;
+    margin-bottom:10px;
+}
+
+.stats{
+    background:#003366;
+    color:white;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    text-align:center;
+}
+
+.stats h2{
+    font-size:45px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.contact-form{
+    max-width:700px;
+    margin:auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.contact-form button{
+    background:#003366;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    cursor:pointer;
+    border-radius:6px;
+}
+
+footer{
+    background:#001933;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Bright Future School</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Admissions</a>
+<a href="#">Facilities</a>
+<a href="#">Gallery</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Bright Future International School</h1>
+<p>Excellence In Education, Leadership & Innovation</p>
+<a href="#" class="btn">Apply Now</a>
+</div>
+</section>
+
+<section>
+<h2 class="title">About Our School</h2>
+
+<div class="about">
+Bright Future International School provides world-class education
+with modern learning facilities, experienced teachers and a safe,
+friendly environment where students thrive academically and socially.
+</div>
+</section>
+
+<section class="stats">
+<h2 class="title" style="color:white;">School Statistics</h2>
+
+<div class="stats-grid">
+<div>
+<h2>2000+</h2>
+<p>Students</p>
+</div>
+
+<div>
+<h2>150+</h2>
+<p>Teachers</p>
+</div>
+
+<div>
+<h2>30+</h2>
+<p>Years Experience</p>
+</div>
+
+<div>
+<h2>98%</h2>
+<p>Exam Success Rate</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="title">Modern Laboratory Facilities</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=900">
+<div class="card-content">
+<h3>Physics Laboratory</h3>
+<p>Modern equipment for mechanics, optics and electricity experiments.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603126857599-f6e157fa2fe6?w=900">
+<div class="card-content">
+<h3>Chemistry Laboratory</h3>
+<p>Well-equipped chemistry laboratory for practical science learning.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=900">
+<div class="card-content">
+<h3>Biology Laboratory</h3>
+<p>Advanced microscopes and biological specimens for students.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900">
+<div class="card-content">
+<h3>Computer Laboratory</h3>
+<p>Modern computers and internet access for ICT education.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="title">Admissions</h2>
+
+<div class="about">
+Admissions are open for Nursery, Primary and Secondary School.
+Applicants must complete an admission form and participate in
+the entrance assessment process.
+</div>
+</section>
+
+<section>
+<h2 class="title">School Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800">
+
+<img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?w=800">
+
+<img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=800">
+
+</div>
+</section>
+
+<section>
+<h2 class="title">Contact Us</h2>
+
+<div class="contact-form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+</section>
+
+<footer>
+<h3>Bright Future International School</h3>
+<p>Lagos, Nigeria</p>
+<p>Phone: +234 XXX XXX XXXX</p>
+<p>Email: info@brightfuture.edu.ng</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html> 
